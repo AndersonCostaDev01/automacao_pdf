@@ -30,3 +30,9 @@ for file in file_list:
 
 marger.write('marger.pdf')
 print('\n Arquivo criado com sucesso')
+
+'''
+Projeto finalizado com sucesso
+
+Ao executar o projeto ele deve retornar uma arquivo na raiz com o pdf somado de todos os arquivos do diretorio "files"
+'''
